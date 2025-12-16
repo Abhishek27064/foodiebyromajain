@@ -1,0 +1,77 @@
+{
+    "hero": {
+        "title": "About Me",
+        "subtitle": "Food Lover & Recipe Creator",
+        "image": "https://images.unsplash.com/photo-1556910103-1c02745aae4d?w=1200&q=80"
+    },
+    "story": {
+        "title": "My Food Journey",
+        "paragraphs": [
+            "Hi there! I'm Roma, and food has always been my passion. What started as experimenting in my grandmother's kitchen has blossomed into a lifelong love affair with cooking, baking, and exploring new flavors.",
+            "Growing up, I was fascinated by how simple ingredients could transform into something magical. My grandmother taught me that cooking is more than just following recipes—it's about putting love into every dish and creating moments that bring people together.",
+            "Today, through foodiebyromajain, I share my culinary adventures with you. From recreating childhood favorites to experimenting with cuisines from around the world, every recipe has a story to tell."
+        ]
+    },
+    "mission": {
+        "title": "What I Believe",
+        "values": [
+            {
+                "title": "Real Food, Real Taste",
+                "description": "I believe in cooking with fresh, quality ingredients and keeping recipes accessible for home cooks.",
+                "icon": "🥬"
+            },
+            {
+                "title": "Food Brings Joy",
+                "description": "Every meal is an opportunity to create memories, share love, and bring people together.",
+                "icon": "❤️"
+            },
+            {
+                "title": "Never Stop Exploring",
+                "description": "There's always something new to learn, taste, and create. I'm constantly experimenting and growing.",
+                "icon": "🌍"
+            }
+        ]
+    },
+    "stats": {
+        "title": "My Foodie Stats",
+        "items": [
+            {
+                "number": "100+",
+                "label": "Recipes Shared"
+            },
+            {
+                "number": "50+",
+                "label": "Restaurants Reviewed"
+            },
+            {
+                "number": "15+",
+                "label": "Cuisines Explored"
+            },
+            {
+                "number": "10K+",
+                "label": "Happy Foodies"
+            }
+        ]
+    },
+    "connect": {
+        "title": "Let's Connect!",
+        "description": "I'd love to hear from you! Whether you have questions about a recipe, want to share your cooking wins, or just want to chat about food—I'm all ears!",
+        "social": [
+            {
+                "platform": "Instagram",
+                "handle": "@foodiebyromajain",
+                "url": "#"
+            },
+            {
+                "platform": "Email",
+                "handle": "foodiebyromajain@gmail.com",
+                "url": "mailto:foodiebyromajain@gmail.com"
+            }
+        ]
+    },
+    "cta": {
+        "title": "Start Cooking!",
+        "description": "Ready to try some delicious recipes? Head over to my recipe collection and find your next favorite dish!",
+        "buttonText": "Browse Recipes"
+    }
+}

@@ -1,0 +1,74 @@
+{
+    "hero": {
+        "title": "Welcome to foodiebyromajain",
+        "subtitle": "Exploring Flavors, Creating Memories",
+        "description": "Join me on a delicious journey through recipes, food reviews, and culinary adventures. From comforting home-cooked meals to exciting new flavors!",
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1200&q=80",
+        "cta": {
+            "primary": {
+                "text": "Explore Menu",
+                "link": "/menu"
+            },
+            "secondary": {
+                "text": "View Gallery",
+                "link": "/gallery"
+            }
+        }
+    },
+    "featured": {
+        "title": "Featured Recipes",
+        "subtitle": "My latest culinary creations"
+    },
+    "instagram": {
+        "title": "Latest from Instagram",
+        "subtitle": "Follow @foodiebyromajain for daily food inspiration",
+        "buttonText": "See More"
+    },
+    "categories": {
+        "title": "Explore by Category",
+        "items": [
+            {
+                "name": "Breakfast",
+                "icon": "🥞",
+                "count": "15+"
+            },
+            {
+                "name": "Lunch",
+                "icon": "🥗",
+                "count": "20+"
+            },
+            {
+                "name": "Dinner",
+                "icon": "🍝",
+                "count": "25+"
+            },
+            {
+                "name": "Desserts",
+                "icon": "🍰",
+                "count": "30+"
+            },
+            {
+                "name": "Drinks",
+                "icon": "☕",
+                "count": "10+"
+            },
+            {
+                "name": "Snacks",
+                "icon": "🍪",
+                "count": "18+"
+            }
+        ]
+    },
+    "about": {
+        "title": "Hi, I'm Roma!",
+        "description": "Food enthusiast, recipe creator, and lover of all things delicious. I believe that food brings people together and every meal is an opportunity to create beautiful memories.",
+        "image": "https://images.unsplash.com/photo-1556910103-1c02745aae4d?w=600&q=80",
+        "buttonText": "Read My Story"
+    },
+    "newsletter": {
+        "title": "Never Miss a Recipe!",
+        "description": "Subscribe to get new recipes and food stories delivered straight to your inbox.",
+        "placeholder": "Enter your email",
+        "buttonText": "Subscribe"
+    }
+}

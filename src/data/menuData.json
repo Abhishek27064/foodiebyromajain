@@ -1,0 +1,253 @@
+{
+    "restaurant": {
+        "name": "foodiebyromajain",
+        "tagline": "Delicious food delivered to your doorstep",
+        "description": "Order fresh, homemade meals prepared with love",
+        "cuisine": "Multi-Cuisine",
+        "deliveryTime": "30-45 minutes",
+        "minimumOrder": 199,
+        "deliveryFee": 49,
+        "freeDeliveryAbove": 499
+    },
+    "categories": [
+        {
+            "id": "all",
+            "name": "All Items",
+            "icon": "🍽️",
+            "color": "#A8D8EA"
+        },
+        {
+            "id": "breakfast",
+            "name": "Breakfast",
+            "icon": "🥞",
+            "color": "#FFD93D"
+        },
+        {
+            "id": "lunch",
+            "name": "Lunch",
+            "icon": "🥗",
+            "color": "#6BCF7F"
+        },
+        {
+            "id": "dinner",
+            "name": "Dinner",
+            "icon": "🍝",
+            "color": "#FF8C94"
+        },
+        {
+            "id": "desserts",
+            "name": "Desserts",
+            "icon": "🍰",
+            "color": "#FFB6D9"
+        },
+        {
+            "id": "drinks",
+            "name": "Drinks",
+            "icon": "☕",
+            "color": "#B8E0D2"
+        },
+        {
+            "id": "snacks",
+            "name": "Snacks",
+            "icon": "🍪",
+            "color": "#FFA8C5"
+        }
+    ],
+    "menuItems": [
+        {
+            "id": 1,
+            "name": "Blueberry Pancake Stack",
+            "category": "breakfast",
+            "price": 249,
+            "image": "https://images.unsplash.com/photo-1528207776546-365bb710ee93?w=800&q=80",
+            "description": "Fluffy pancakes with fresh blueberries, maple syrup & butter",
+            "isVeg": true,
+            "isPopular": true,
+            "rating": 4.8,
+            "prepTime": "15 mins",
+            "servings": "2 people"
+        },
+        {
+            "id": 2,
+            "name": "Classic Margherita Pizza",
+            "category": "dinner",
+            "price": 399,
+            "image": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=800&q=80",
+            "description": "Hand-tossed pizza with fresh mozzarella, basil & tomato sauce",
+            "isVeg": true,
+            "isPopular": true,
+            "rating": 4.9,
+            "prepTime": "25 mins",
+            "servings": "2-3 people"
+        },
+        {
+            "id": 3,
+            "name": "Chocolate Fudge Brownie",
+            "category": "desserts",
+            "price": 149,
+            "image": "https://images.unsplash.com/photo-1607920591413-4ec007e70023?w=800&q=80",
+            "description": "Rich, gooey brownies with chocolate chips, served warm",
+            "isVeg": true,
+            "isPopular": true,
+            "rating": 4.7,
+            "prepTime": "10 mins",
+            "servings": "1-2 people"
+        },
+        {
+            "id": 4,
+            "name": "Mediterranean Quinoa Bowl",
+            "category": "lunch",
+            "price": 299,
+            "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=800&q=80",
+            "description": "Healthy bowl with quinoa, chickpeas, veggies, feta & tahini dressing",
+            "isVeg": true,
+            "isPopular": false,
+            "rating": 4.6,
+            "prepTime": "20 mins",
+            "servings": "1 person"
+        },
+        {
+            "id": 5,
+            "name": "Iced Matcha Latte",
+            "category": "drinks",
+            "price": 179,
+            "image": "https://images.unsplash.com/photo-1536013564-f9cb9dc7c1d3?w=800&q=80",
+            "description": "Creamy matcha with milk, ice & a hint of sweetness",
+            "isVeg": true,
+            "isPopular": true,
+            "rating": 4.5,
+            "prepTime": "5 mins",
+            "servings": "1 person"
+        },
+        {
+            "id": 6,
+            "name": "Butter Croissant (2 pcs)",
+            "category": "breakfast",
+            "price": 129,
+            "image": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=800&q=80",
+            "description": "Flaky, buttery croissants baked fresh daily",
+            "isVeg": true,
+            "isPopular": false,
+            "rating": 4.8,
+            "prepTime": "5 mins",
+            "servings": "1 person"
+        },
+        {
+            "id": 7,
+            "name": "Strawberry Cheesecake Slice",
+            "category": "desserts",
+            "price": 199,
+            "image": "https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=800&q=80",
+            "description": "Creamy cheesecake with fresh strawberry topping",
+            "isVeg": true,
+            "isPopular": true,
+            "rating": 4.9,
+            "prepTime": "5 mins",
+            "servings": "1 person"
+        },
+        {
+            "id": 8,
+            "name": "Thai Basil Chicken Bowl",
+            "category": "dinner",
+            "price": 329,
+            "image": "https://images.unsplash.com/photo-1455619452474-d2be8b1e70cd?w=800&q=80",
+            "description": "Spicy stir-fried chicken with basil, served with jasmine rice",
+            "isVeg": false,
+            "isPopular": true,
+            "rating": 4.7,
+            "prepTime": "20 mins",
+            "servings": "1 person"
+        },
+        {
+            "id": 9,
+            "name": "Grilled Chicken Burger",
+            "category": "lunch",
+            "price": 269,
+            "image": "https://images.unsplash.com/photo-1571091718767-18b5b1457add?w=800&q=80",
+            "description": "Juicy grilled chicken patty with lettuce, tomato & special sauce",
+            "isVeg": false,
+            "isPopular": true,
+            "rating": 4.6,
+            "prepTime": "15 mins",
+            "servings": "1 person"
+        },
+        {
+            "id": 10,
+            "name": "Fresh Fruit Smoothie",
+            "category": "drinks",
+            "price": 149,
+            "image": "https://images.unsplash.com/photo-1505252585461-04db1eb84625?w=800&q=80",
+            "description": "Blended fresh fruits with yogurt & honey",
+            "isVeg": true,
+            "isPopular": false,
+            "rating": 4.5,
+            "prepTime": "5 mins",
+            "servings": "1 person"
+        },
+        {
+            "id": 11,
+            "name": "Veggie Spring Rolls (6 pcs)",
+            "category": "snacks",
+            "price": 189,
+            "image": "https://images.unsplash.com/photo-1529042410759-befb1204b468?w=800&q=80",
+            "description": "Crispy spring rolls with mixed vegetables & sweet chili sauce",
+            "isVeg": true,
+            "isPopular": false,
+            "rating": 4.4,
+            "prepTime": "15 mins",
+            "servings": "2 people"
+        },
+        {
+            "id": 12,
+            "name": "Chicken Tikka Wrap",
+            "category": "lunch",
+            "price": 229,
+            "image": "https://images.unsplash.com/photo-1626700051175-6818013e1d4f?w=800&q=80",
+            "description": "Spicy chicken tikka wrapped in soft tortilla with veggies",
+            "isVeg": false,
+            "isPopular": true,
+            "rating": 4.7,
+            "prepTime": "10 mins",
+            "servings": "1 person"
+        },
+        {
+            "id": 13,
+            "name": "Masala Chai",
+            "category": "drinks",
+            "price": 79,
+            "image": "https://images.unsplash.com/photo-1576092768241-dec231879fc3?w=800&q=80",
+            "description": "Traditional Indian spiced tea with milk",
+            "isVeg": true,
+            "isPopular": true,
+            "rating": 4.8,
+            "prepTime": "5 mins",
+            "servings": "1 person"
+        },
+        {
+            "id": 14,
+            "name": "Pasta Alfredo",
+            "category": "dinner",
+            "price": 349,
+            "image": "https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=800&q=80",
+            "description": "Creamy fettuccine pasta with parmesan & garlic",
+            "isVeg": true,
+            "isPopular": false,
+            "rating": 4.6,
+            "prepTime": "20 mins",
+            "servings": "1 person"
+        },
+        {
+            "id": 15,
+            "name": "Chocolate Chip Cookies (4 pcs)",
+            "category": "snacks",
+            "price": 99,
+            "image": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=800&q=80",
+            "description": "Fresh-baked cookies loaded with chocolate chips",
+            "isVeg": true,
+            "isPopular": false,
+            "rating": 4.7,
+            "prepTime": "5 mins",
+            "servings": "1-2 people"
+        }
+    ]
+}

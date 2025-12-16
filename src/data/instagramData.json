@@ -1,0 +1,111 @@
+{
+    "posts": [
+        {
+            "id": 1,
+            "image": "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=600&q=80",
+            "caption": "Homemade pancakes with fresh berries and maple syrup 🥞✨ Perfect weekend breakfast!",
+            "likes": 234,
+            "date": "2024-12-10",
+            "category": "breakfast"
+        },
+        {
+            "id": 2,
+            "image": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600&q=80",
+            "caption": "Thin crust margherita pizza made from scratch 🍕 That crispy perfection!",
+            "likes": 456,
+            "date": "2024-12-08",
+            "category": "dinner"
+        },
+        {
+            "id": 3,
+            "image": "https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=600&q=80",
+            "caption": "Triple chocolate fudge brownies 🍫 Gooey, rich, and absolutely irresistible!",
+            "likes": 389,
+            "date": "2024-12-05",
+            "category": "dessert"
+        },
+        {
+            "id": 4,
+            "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=600&q=80",
+            "caption": "Fresh garden salad with homemade vinaigrette 🥗 Healthy never tasted this good!",
+            "likes": 198,
+            "date": "2024-12-03",
+            "category": "salads"
+        },
+        {
+            "id": 5,
+            "image": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=600&q=80",
+            "caption": "Buttery croissants fresh from the oven 🥐 Flaky layers of heaven!",
+            "likes": 512,
+            "date": "2024-12-01",
+            "category": "breakfast"
+        },
+        {
+            "id": 6,
+            "image": "https://images.unsplash.com/photo-1625944230945-1b7dd3b949ab?w=600&q=80",
+            "caption": "Creamy carbonara with crispy bacon 🍝 Italian comfort food at its finest!",
+            "likes": 423,
+            "date": "2024-11-28",
+            "category": "dinner"
+        },
+        {
+            "id": 7,
+            "image": "https://images.unsplash.com/photo-1587314168485-3236d6710814?w=600&q=80",
+            "caption": "Berry cheesecake with graham cracker crust 🍰 Smooth, creamy, perfection!",
+            "likes": 567,
+            "date": "2024-11-25",
+            "category": "dessert"
+        },
+        {
+            "id": 8,
+            "image": "https://images.unsplash.com/photo-1600367683345-e3e8c5c5be94?w=600&q=80",
+            "caption": "Colorful Buddha bowl with quinoa and roasted veggies 🌈 Nourish your body!",
+            "likes": 289,
+            "date": "2024-11-22",
+            "category": "healthy"
+        },
+        {
+            "id": 9,
+            "image": "https://images.unsplash.com/photo-1571091718767-18b5b1457add?w=600&q=80",
+            "caption": "Juicy burgers with all the fixings 🍔 Comfort food goals!",
+            "likes": 678,
+            "date": "2024-11-20",
+            "category": "dinner"
+        },
+        {
+            "id": 10,
+            "image": "https://images.unsplash.com/photo-1576373723850-e1e3e1e2dc26?w=600&q=80",
+            "caption": "Iced matcha latte art ☕✨ Caffeine and creativity!",
+            "likes": 345,
+            "date": "2024-11-18",
+            "category": "drinks"
+        },
+        {
+            "id": 11,
+            "image": "https://images.unsplash.com/photo-1559847844-5315695dadae?w=600&q=80",
+            "caption": "Homemade sushi rolls 🍣 Fresh, colorful, delicious!",
+            "likes": 489,
+            "date": "2024-11-15",
+            "category": "dinner"
+        },
+        {
+            "id": 12,
+            "image": "https://images.unsplash.com/photo-1489903284297-517db24ae4fe?w=600&q=80",
+            "caption": "Fruit tart with vanilla custard 🥧 Nature's candy!",
+            "likes": 412,
+            "date": "2024-11-12",
+            "category": "dessert"
+        }
+    ],
+    "categories": [
+        "all",
+        "breakfast",
+        "lunch",
+        "dinner",
+        "dessert",
+        "snacks",
+        "drinks",
+        "salads",
+        "healthy"
+    ]
+}

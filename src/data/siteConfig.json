@@ -1,0 +1,50 @@
+{
+    "siteName": "foodiebyromajain",
+    "tagline": "Exploring flavors, creating memories",
+    "description": "A food lover's journey through recipes, reviews, and culinary adventures",
+    "colors": {
+        "primary": "#A8D8EA",
+        "secondary": "#FFB6D9",
+        "accent": "#FFA8C5",
+        "background": "#F8F9FF",
+        "text": "#2C3E50",
+        "textLight": "#6C7A89"
+    },
+    "contact": {
+        "email": "foodiebyromajain@gmail.com",
+        "instagram": "@foodiebyromajain",
+        "instagramUrl": "https://instagram.com/foodiebyromajain"
+    },
+    "navigation": [
+        {
+            "label": "Home",
+            "path": "/"
+        },
+        {
+            "label": "Gallery",
+            "path": "/gallery"
+        },
+        {
+            "label": "Menu",
+            "path": "/menu"
+        },
+        {
+            "label": "About",
+            "path": "/about"
+        },
+        {
+            "label": "Contact",
+            "path": "/contact"
+        }
+    ],
+    "footer": {
+        "copyright": "foodiebyromajain. All rights reserved.",
+        "socialLinks": [
+            {
+                "platform": "Instagram",
+                "url": "https://instagram.com/foodiebyromajain",
+                "icon": "instagram"
+            }
+        ]
+    }
+}
